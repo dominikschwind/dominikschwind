@@ -7,6 +7,7 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [Refreshments](https://dominik.photos/photo/yoIr3EWPH8)
 - [last.fm API](https://lostfocus.de/2026/11/18/last-fm-api/)
 - [Still burning](https://lostfocus.de/2026/11/18/still-burning/)
 - [Content](https://lostfocus.de/2026/11/17/content/)
@@ -16,5 +17,4 @@ And yet, here is what I have done on my blog, my linkblog and my photoblog:
 - [E8](https://dominik.photos/photo/AV8s1igzRC)
 - [2026-W46: Time flies. So does fruit.](https://lostfocus.de/2026/11/15/2026-w46-time-flies-so-does-fruit/)
 - [Foggy evening walk](https://dominik.photos/photo/6M6gxZbenF)
-- [Foggy evening walk](https://dominik.photos/photo/i2lDfaj7G4)
 <!-- POST-LIST:END -->

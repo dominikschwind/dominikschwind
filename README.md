@@ -7,14 +7,14 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [Raffles](https://dominik.photos/photo/ufL2YK1rnl)
+- [7 Eleven](https://dominik.photos/photo/VW7XmZF31w)
+- [Tourist panorama](https://dominik.photos/photo/EGphxLZ9ck)
+- [Old lady](https://dominik.photos/photo/gqWHJdmfrX)
+- [Singapore from the air](https://dominik.photos/photo/Us8LWZg9DA)
+- [Window seat](https://dominik.photos/photo/bTTZn4Y5Fq)
 - [2026-W47 and W48: Search](https://lostfocus.de/2026/11/29/2026-w47-and-w48-search/)
 - [Oh.](https://dominik.photos/photo/cwBuasQi8r)
 - [And now kith](https://dominik.photos/photo/zjEcwP3ZbD)
 - [Refreshments](https://dominik.photos/photo/yoIr3EWPH8)
-- [last.fm API](https://lostfocus.de/2026/11/18/last-fm-api/)
-- [Still burning](https://lostfocus.de/2026/11/18/still-burning/)
-- [Content](https://lostfocus.de/2026/11/17/content/)
-- [New James Bond announced ... and the name’s Pattinson, Robert Pattinson](https://www.theguardian.com/film/2026/nov/16/new-james-bond-announced-and-the-names-pattinson-robert-pattinson)
-- [Campus](https://dominik.photos/photo/l2PiGAYKIU)
-- [U2: Carnaval de Luz review – rousing, restorative rock from a band ready to take on the world again](https://www.theguardian.com/music/2026/nov/09/u2-carnaval-de-luz-review)
 <!-- POST-LIST:END -->

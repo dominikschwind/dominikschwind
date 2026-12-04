@@ -7,14 +7,14 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [Meow](https://dominik.photos/photo/H3CVtlDrOm)
+- [Lau Pa Sat](https://dominik.photos/photo/29RY5XM6fr)
+- [Of course](https://dominik.photos/photo/vN9mzDoNU0)
+- [Traffic Jam](https://dominik.photos/photo/xcFoCpeNMW)
+- [Little India](https://dominik.photos/photo/95VFqgRua4)
+- [Jenga](https://dominik.photos/photo/ndSqfPa3Cp)
+- [Christmas Market](https://dominik.photos/photo/pRZklVeMgb)
+- [Nice colours](https://dominik.photos/photo/AV3s1igzRC)
+- [&quot;Hm.&quot;](https://dominik.photos/photo/OIiJLhNcSb)
 - [Private-ish posts](https://lostfocus.de/2026/12/01/private-ish-posts/)
-- [Raffles](https://dominik.photos/photo/ufL2YK1rnl)
-- [7 Eleven](https://dominik.photos/photo/VW7XmZF31w)
-- [Tourist panorama](https://dominik.photos/photo/EGphxLZ9ck)
-- [Old lady](https://dominik.photos/photo/gqWHJdmfrX)
-- [Singapore from the air](https://dominik.photos/photo/Us8LWZg9DA)
-- [Window seat](https://dominik.photos/photo/bTTZn4Y5Fq)
-- [2026-W47 and W48: Search](https://lostfocus.de/2026/11/29/2026-w47-and-w48-search/)
-- [Oh.](https://dominik.photos/photo/cwBuasQi8r)
-- [And now kith](https://dominik.photos/photo/zjEcwP3ZbD)
 <!-- POST-LIST:END -->

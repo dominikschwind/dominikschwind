@@ -7,14 +7,14 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
-- [Meow](https://dominik.photos/photo/H3CVtlDrOm)
-- [Lau Pa Sat](https://dominik.photos/photo/29RY5XM6fr)
-- [Of course](https://dominik.photos/photo/vN9mzDoNU0)
-- [Traffic Jam](https://dominik.photos/photo/xcFoCpeNMW)
-- [Little India](https://dominik.photos/photo/95VFqgRua4)
-- [Jenga](https://dominik.photos/photo/ndSqfPa3Cp)
-- [Christmas Market](https://dominik.photos/photo/pRZklVeMgb)
-- [Nice colours](https://dominik.photos/photo/AV3s1igzRC)
-- [&quot;Hm.&quot;](https://dominik.photos/photo/OIiJLhNcSb)
-- [Private-ish posts](https://lostfocus.de/2026/12/01/private-ish-posts/)
+- [Always opportunities](https://dominik.photos/photo/sXz8jaGony)
+- [Too early for the waterfall, but still impressive](https://dominik.photos/photo/pRxklVeMgb)
+- [Who built these buggers a memorial?](https://dominik.photos/photo/M7wnyloHRU)
+- [Of course](https://dominik.photos/photo/5goQZnCRf8)
+- [Singapore by night](https://dominik.photos/photo/mzHx3nOJap)
+- [Merry Christmas](https://dominik.photos/photo/DEZPsx31Wa)
+- [Tiger Balm!](https://dominik.photos/photo/3OjWpPTcf5)
+- [Whoops](https://dominik.photos/photo/keCKT9MVfb)
+- [Guardian](https://dominik.photos/photo/FQOGX8NaP3)
+- [Hello!](https://dominik.photos/photo/5gCQZnCRf8)
 <!-- POST-LIST:END -->

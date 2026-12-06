@@ -7,6 +7,7 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [2026-W49: Rice and Fall](https://lostfocus.de/2026/12/06/2026-w49-rice-and-fall/)
 - [Always opportunities](https://dominik.photos/photo/sXz8jaGony)
 - [Too early for the waterfall, but still impressive](https://dominik.photos/photo/pRxklVeMgb)
 - [Who built these buggers a memorial?](https://dominik.photos/photo/M7wnyloHRU)
@@ -16,5 +17,4 @@ And yet, here is what I have done on my blog, my linkblog and my photoblog:
 - [Tiger Balm!](https://dominik.photos/photo/3OjWpPTcf5)
 - [Whoops](https://dominik.photos/photo/keCKT9MVfb)
 - [Guardian](https://dominik.photos/photo/FQOGX8NaP3)
-- [Hello!](https://dominik.photos/photo/5gCQZnCRf8)
 <!-- POST-LIST:END -->

@@ -7,14 +7,14 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
-- [2026-W49: Rice and Fall](https://lostfocus.de/2026/12/06/2026-w49-rice-and-fall/)
-- [Always opportunities](https://dominik.photos/photo/sXz8jaGony)
-- [Too early for the waterfall, but still impressive](https://dominik.photos/photo/pRxklVeMgb)
-- [Who built these buggers a memorial?](https://dominik.photos/photo/M7wnyloHRU)
-- [Of course](https://dominik.photos/photo/5goQZnCRf8)
-- [Singapore by night](https://dominik.photos/photo/mzHx3nOJap)
-- [Merry Christmas](https://dominik.photos/photo/DEZPsx31Wa)
-- [Tiger Balm!](https://dominik.photos/photo/3OjWpPTcf5)
-- [Whoops](https://dominik.photos/photo/keCKT9MVfb)
-- [Guardian](https://dominik.photos/photo/FQOGX8NaP3)
+- [2026-W50: Desaturated](https://lostfocus.de/2026/12/13/2026-w50-desaturated/)
+- [E30](https://dominik.photos/photo/K6k5Q8YFGz)
+- [I like models](https://dominik.photos/photo/IPCvBlcSU2)
+- [Wheels off](https://dominik.photos/photo/hU2BvQ85Ws)
+- [Slightly creepy from this angle](https://dominik.photos/photo/K6U5Q8YFGz)
+- [New photo](https://dominik.photos/photo/L8fpHOn63V)
+- [Steps](https://dominik.photos/photo/SDJIszOMIv)
+- [Satay whenever possible](https://dominik.photos/photo/Z1eMUPd7wV)
+- [New photo](https://dominik.photos/photo/kewKT9MVfb)
+- [New photo](https://dominik.photos/photo/X0Abb5HTmV)
 <!-- POST-LIST:END -->

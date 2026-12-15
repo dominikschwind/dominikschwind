@@ -7,6 +7,7 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [THE 50 BEST SONGS OF 2026](https://www.nme.com/lists/end-of-year/best-songs-2026-3978405)
 - [2026-W50: Desaturated](https://lostfocus.de/2026/12/13/2026-w50-desaturated/)
 - [E30](https://dominik.photos/photo/K6k5Q8YFGz)
 - [I like models](https://dominik.photos/photo/IPCvBlcSU2)
@@ -16,5 +17,4 @@ And yet, here is what I have done on my blog, my linkblog and my photoblog:
 - [Steps](https://dominik.photos/photo/SDJIszOMIv)
 - [Satay whenever possible](https://dominik.photos/photo/Z1eMUPd7wV)
 - [New photo](https://dominik.photos/photo/kewKT9MVfb)
-- [New photo](https://dominik.photos/photo/X0Abb5HTmV)
 <!-- POST-LIST:END -->

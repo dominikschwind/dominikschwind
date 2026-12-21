@@ -7,14 +7,14 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
-- [Thailand says goodbye to Queen Sirikit – in pictures](https://www.theguardian.com/world/gallery/2026/dec/17/thailand-says-goodbye-to-queen-sirikit-in-pictures)
-- [Internet Friends](https://xkcd.com/3338/)
-- [THE 50 BEST SONGS OF 2026](https://www.nme.com/lists/end-of-year/best-songs-2026-3978405)
-- [2026-W50: Desaturated](https://lostfocus.de/2026/12/13/2026-w50-desaturated/)
-- [E30](https://dominik.photos/photo/K6k5Q8YFGz)
-- [I like models](https://dominik.photos/photo/IPCvBlcSU2)
-- [Wheels off](https://dominik.photos/photo/hU2BvQ85Ws)
-- [Slightly creepy from this angle](https://dominik.photos/photo/K6U5Q8YFGz)
-- [New photo](https://dominik.photos/photo/L8fpHOn63V)
-- [Steps](https://dominik.photos/photo/SDJIszOMIv)
+- [Best way to end a day](https://dominik.photos/photo/b11Zn4Y5Fq)
+- [Cats!](https://dominik.photos/photo/U8sLWZg9DA)
+- [Rubber ducky](https://dominik.photos/photo/cfjuasQi8r)
+- [I like Bangkok](https://dominik.photos/photo/zwhcwP3ZbD)
+- [Buddies](https://dominik.photos/photo/ylvr3EWPH8)
+- [Sunrise](https://dominik.photos/photo/lYNiGAYKIU)
+- [Just hanging out](https://dominik.photos/photo/AXRs1igzRC)
+- [Great views from the plane over Malaysia](https://dominik.photos/photo/6qHgxZbenF)
+- [Wonderful window seat](https://dominik.photos/photo/iYiDfaj7G4)
+- [2026-W51: The Three Hos](https://lostfocus.de/2026/12/20/2026-w51-the-three-hos/)
 <!-- POST-LIST:END -->

@@ -7,6 +7,7 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [Mind Enterprises FULL Live Set @ Electric Castle 2026 | A Little Disco Time Travel](https://www.youtube.com/watch?v=_VuDlsHs0_s)
 - [Best way to end a day](https://dominik.photos/photo/b11Zn4Y5Fq)
 - [Cats!](https://dominik.photos/photo/U8sLWZg9DA)
 - [Rubber ducky](https://dominik.photos/photo/cfjuasQi8r)
@@ -16,5 +17,4 @@ And yet, here is what I have done on my blog, my linkblog and my photoblog:
 - [Just hanging out](https://dominik.photos/photo/AXRs1igzRC)
 - [Great views from the plane over Malaysia](https://dominik.photos/photo/6qHgxZbenF)
 - [Wonderful window seat](https://dominik.photos/photo/iYiDfaj7G4)
-- [2026-W51: The Three Hos](https://lostfocus.de/2026/12/20/2026-w51-the-three-hos/)
 <!-- POST-LIST:END -->

@@ -7,6 +7,7 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [The OXO Rapid Brewer](https://www.youtube.com/watch?v=-TBz5sokkoI)
 - [Mind Enterprises FULL Live Set @ Electric Castle 2026 | A Little Disco Time Travel](https://www.youtube.com/watch?v=_VuDlsHs0_s)
 - [Best way to end a day](https://dominik.photos/photo/b11Zn4Y5Fq)
 - [Cats!](https://dominik.photos/photo/U8sLWZg9DA)
@@ -16,5 +17,4 @@ And yet, here is what I have done on my blog, my linkblog and my photoblog:
 - [Sunrise](https://dominik.photos/photo/lYNiGAYKIU)
 - [Just hanging out](https://dominik.photos/photo/AXRs1igzRC)
 - [Great views from the plane over Malaysia](https://dominik.photos/photo/6qHgxZbenF)
-- [Wonderful window seat](https://dominik.photos/photo/iYiDfaj7G4)
 <!-- POST-LIST:END -->

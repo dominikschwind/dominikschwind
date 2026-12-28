@@ -7,14 +7,14 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
-- [The OXO Rapid Brewer](https://www.youtube.com/watch?v=-TBz5sokkoI)
-- [Mind Enterprises FULL Live Set @ Electric Castle 2026 | A Little Disco Time Travel](https://www.youtube.com/watch?v=_VuDlsHs0_s)
-- [Best way to end a day](https://dominik.photos/photo/b11Zn4Y5Fq)
-- [Cats!](https://dominik.photos/photo/U8sLWZg9DA)
-- [Rubber ducky](https://dominik.photos/photo/cfjuasQi8r)
-- [I like Bangkok](https://dominik.photos/photo/zwhcwP3ZbD)
-- [Buddies](https://dominik.photos/photo/ylvr3EWPH8)
-- [Sunrise](https://dominik.photos/photo/lYNiGAYKIU)
-- [Just hanging out](https://dominik.photos/photo/AXRs1igzRC)
-- [Great views from the plane over Malaysia](https://dominik.photos/photo/6qHgxZbenF)
+- [Storage](https://dominik.photos/photo/2FeY5XM6fr)
+- [Always Coca-Cola](https://dominik.photos/photo/vzFmzDoNU0)
+- [Prayer](https://dominik.photos/photo/xuGoCpeNMW)
+- [Spire](https://dominik.photos/photo/9QXFqgRua4)
+- [Shade](https://dominik.photos/photo/n4IqfPa3Cp)
+- [Temple dogs](https://dominik.photos/photo/peMklVeMgb)
+- [New photo](https://dominik.photos/photo/AXWs1igzRC)
+- [Monkey business](https://dominik.photos/photo/OvDJLhNcSb)
+- [Blue skies](https://dominik.photos/photo/u9p2YK1rnl)
+- [Coffee time](https://dominik.photos/photo/V0dXmZF31w)
 <!-- POST-LIST:END -->

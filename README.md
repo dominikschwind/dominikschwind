@@ -7,6 +7,7 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [The recovery of the Morris Worm&#39;s original source code, after 38 years — Stratosphere Laboratory](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 - [Storage](https://dominik.photos/photo/2FeY5XM6fr)
 - [Always Coca-Cola](https://dominik.photos/photo/vzFmzDoNU0)
 - [Prayer](https://dominik.photos/photo/xuGoCpeNMW)
@@ -16,5 +17,4 @@ And yet, here is what I have done on my blog, my linkblog and my photoblog:
 - [New photo](https://dominik.photos/photo/AXWs1igzRC)
 - [Monkey business](https://dominik.photos/photo/OvDJLhNcSb)
 - [Blue skies](https://dominik.photos/photo/u9p2YK1rnl)
-- [Coffee time](https://dominik.photos/photo/V0dXmZF31w)
 <!-- POST-LIST:END -->

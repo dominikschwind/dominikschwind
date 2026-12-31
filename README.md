@@ -7,14 +7,14 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
-- [The recovery of the Morris Worm&#39;s original source code, after 38 years — Stratosphere Laboratory](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-- [Storage](https://dominik.photos/photo/2FeY5XM6fr)
-- [Always Coca-Cola](https://dominik.photos/photo/vzFmzDoNU0)
-- [Prayer](https://dominik.photos/photo/xuGoCpeNMW)
-- [Spire](https://dominik.photos/photo/9QXFqgRua4)
-- [Shade](https://dominik.photos/photo/n4IqfPa3Cp)
-- [Temple dogs](https://dominik.photos/photo/peMklVeMgb)
-- [New photo](https://dominik.photos/photo/AXWs1igzRC)
-- [Monkey business](https://dominik.photos/photo/OvDJLhNcSb)
-- [Blue skies](https://dominik.photos/photo/u9p2YK1rnl)
+- [Leaving](https://dominik.photos/photo/QVYA48cIW7)
+- [SW1](https://dominik.photos/photo/QV2A48cIW7)
+- [New photo](https://dominik.photos/photo/8ZYR0I7fEb)
+- [Wat Pho](https://dominik.photos/photo/riVClYtECF)
+- [King of the hill](https://dominik.photos/photo/sbc8jaGony)
+- [New photo](https://dominik.photos/photo/peoklVeMgb)
+- [Tuk Tuk Tuk Tuk](https://dominik.photos/photo/MdfnyloHRU)
+- [New photo](https://dominik.photos/photo/5HlQZnCRf8)
+- [New photo](https://dominik.photos/photo/mcVx3nOJap)
+- [Thumbs up](https://dominik.photos/photo/DhMPsx31Wa)
 <!-- POST-LIST:END -->

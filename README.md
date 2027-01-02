@@ -7,6 +7,7 @@ and OpenSource things.
 And yet, here is what I have done on my blog, my linkblog and my photoblog:
 
 <!-- POST-LIST:START -->
+- [NASA Is Monitoring a Vast, Growing Anomaly in Earth&#39;s Magnetic Field](https://www.sciencealert.com/nasa-is-monitoring-a-vast-growing-anomaly-in-earths-magnetic-field)
 - [Leaving](https://dominik.photos/photo/QVYA48cIW7)
 - [SW1](https://dominik.photos/photo/QV2A48cIW7)
 - [New photo](https://dominik.photos/photo/8ZYR0I7fEb)
@@ -16,5 +17,4 @@ And yet, here is what I have done on my blog, my linkblog and my photoblog:
 - [Tuk Tuk Tuk Tuk](https://dominik.photos/photo/MdfnyloHRU)
 - [New photo](https://dominik.photos/photo/5HlQZnCRf8)
 - [New photo](https://dominik.photos/photo/mcVx3nOJap)
-- [Thumbs up](https://dominik.photos/photo/DhMPsx31Wa)
 <!-- POST-LIST:END -->
